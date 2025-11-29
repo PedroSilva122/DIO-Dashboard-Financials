@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "DIO-dashboard-financialsPBIP"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e93e9c06-3d57-43b3-b9d8-34e7ebe6cfb0"
+  }
+}
